@@ -1,6 +1,6 @@
 # 💧 Water Quality & Potability Analysis
 
-## 📌 Deskripsi Proyek
+## 📌 Deskripsi
 Proyek ini bertujuan untuk menganalisis parameter kualitas air (seperti pH, Turbidity, Sulfate, dll) untuk memprediksi apakah sebuah sumber air layak minum (Potable) atau tidak. Analisis ini menggunakan pendekatan Data Science yang digabungkan dengan **standar kelayakan air WHO (World Health Organization)**.
 
 ## 🛠️ Tools yang Digunakan
